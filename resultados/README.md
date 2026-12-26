@@ -1,10 +1,10 @@
 # 🏠 Propiedades apto crédito
 
-**Última búsqueda:** 2026-12-25 23:03 (hora Argentina) · **0 propiedades** · **0 nuevas** 🆕
+**Última búsqueda:** 2026-12-26 13:45 (hora Argentina) · **0 propiedades** · **0 nuevas** 🆕
 
 Filtros: departamento, ph · palermo, belgrano, villa-crespo · USD 60.000 a 150.000 · 2 a 4 amb · desde 40 m²
 
-Por portal: zonaprop: ⚠️ bloqueado · argenprop: ⚠️ bloqueado · mercadolibre: 0
+Por portal: zonaprop: ⚠️ bloqueado · argenprop: ⚠️ bloqueado · mercadolibre: ⚠️ bloqueado
 
 💙💛 **Versión linda:** abrí el reporte web (link de GitHub Pages en el README principal) o descargá [index.html](index.html) y abrilo con doble click.
 
